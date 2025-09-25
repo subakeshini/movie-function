@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🎬 Movie Recommendation App</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input, button, select { margin: 5px; padding: 5px; }
+    .movie { padding: 10px; border: 1px solid #ccc; margin: 5px 0; background: #f4f4f4; }
+  </style>
+</head>
+<body>
+
+  <h1>🎬 Movie Recommendation App</h1>
+
+  <h3>Add a Movie</h3>
+  <input type="text" id="movieTitle" placeholder="Movie Title" />
+  <input type="text" id="movieGenre" placeholder="Genre" />
+  <button onclick="handleAddMovie()">Add Movie</button>
+
+  <h3>Rate a Movie</h3>
+  <input type="text" id="rateTitle" placeholder="Movie Title" />
+  <input type="number" id="rateValue" placeholder="Rating (1-10)" min="1" max="10" />
+  <button onclick="handleRateMovie()">Rate</button>
+
+  <h3>Recommend Movies</h3>
+  <input type="text" id="genreInput" placeholder="Genre to Recommend" />
+  <button onclick="recommendMovies()">Recommend</button>
+
+  <h3>Other Features</h3>
+  <button onclick="showAverageRating()">🎯 Average Rating</button>
+  <button onclick="showTopRated()">🔥 Top Rated Movies</button>
+  <button onclick="listAllMovies()">📋 List All Movies</button>
+
+  <div id="output"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
